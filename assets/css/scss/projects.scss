@@ -1,0 +1,77 @@
+$white: #fff;
+$black:#241f20;
+$purple: #8e172f;
+$gray: #f3f3f3;
+$line: #d1d3d4;
+$transition: 0.2s ease-out;
+html {
+    height: 100vh;
+}
+body{
+    background: $purple;
+   height: 100vh
+}
+
+#main {
+    height: 100vh;
+}
+
+#header{
+   background: transparent;
+   & #header__logo{
+    & svg {
+        path,
+        rect,
+        polygon {
+            fill: $white;
+        }
+    }
+   }
+   & #header__navigation {
+     & ul {
+        & li {
+            a{
+                color: $white;
+                border-color: $white;
+                & > span{
+                    color: $white;
+                 
+                }
+            }
+            &.current-menu-item {
+                & a{
+                    background: $white;
+                    color: $purple;
+                    & > span{
+                        color: $purple;
+                    
+                    }
+                }
+            }
+         
+        }
+     }
+   }
+}
+#footer{
+    display: none;
+}
+
+#projects {
+    color: $white;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    & h1,
+    & h2 {
+        color: $white;
+    }
+    & .project__swiper{
+        height: 50vh;
+        & .swiper-slide{
+            width: auto;
+            height:50vh
+        }
+    }
+}

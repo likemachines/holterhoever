@@ -1,2 +1,2 @@
-# holterhoever
-Holterhöver Wordpress Theme
+# nova-z
+Nova-Z Wordpress Theme

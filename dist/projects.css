@@ -1,0 +1,60 @@
+/*!*******************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js!./node_modules/sass-loader/dist/cjs.js!./assets/css/projects.scss ***!
+  \*******************************************************************************************************************/
+html {
+  height: 100vh;
+}
+
+body {
+  background: #8e172f;
+  height: 100vh;
+}
+
+#main {
+  height: 100vh;
+}
+
+#header {
+  background: transparent;
+}
+#header #header__logo svg path,
+#header #header__logo svg rect,
+#header #header__logo svg polygon {
+  fill: #fff;
+}
+#header #header__navigation ul li a {
+  color: #fff;
+  border-color: #fff;
+}
+#header #header__navigation ul li a > span {
+  color: #fff;
+}
+#header #header__navigation ul li.current-menu-item a {
+  background: #fff;
+  color: #8e172f;
+}
+#header #header__navigation ul li.current-menu-item a > span {
+  color: #8e172f;
+}
+
+#footer {
+  display: none;
+}
+
+#projects {
+  color: #fff;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+#projects h1, #projects h2 {
+  color: #fff;
+}
+#projects .project__swiper {
+  height: 50vh;
+}
+#projects .project__swiper .swiper-slide {
+  width: auto;
+  height: 50vh;
+}
